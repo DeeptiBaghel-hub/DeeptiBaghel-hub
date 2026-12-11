@@ -203,25 +203,26 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <div align="center">
 
-<a href="https://github.com/DeeptiBaghel-hub?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-241238?style=for-the-badge&labelColor=12091D&color=9B4DCA" alt="Explore repositories"/></a>
-<a href="https://github.com/DeeptiBaghel-hub?tab=stars"><img src="https://img.shields.io/badge/VIEW-STARRED_PROJECTS-241238?style=for-the-badge&labelColor=12091D&color=F08ACB" alt="Starred projects"/></a>
-<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/OPEN-GITHUB_PROFILE-241238?style=for-the-badge&logo=github&logoColor=white&labelColor=12091D" alt="Open GitHub profile"/></a>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeeptiBaghel-hub&theme=github_dark" alt="GitHub contribution and profile summary"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?style=for-the-badge&label=FOLLOWERS&color=9B4DCA&labelColor=12091D" alt="GitHub followers"/></a>
-<a href="https://github.com/DeeptiBaghel-hub?tab=repositories"><img src="https://img.shields.io/github/repos/DeeptiBaghel-hub?style=for-the-badge&label=PUBLIC%20REPOSITORIES&color=9B4DCA&labelColor=12091D" alt="Public repositories"/></a>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeeptiBaghel-hub&theme=github_dark" alt="GitHub statistics"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeeptiBaghel-hub&theme=github_dark" alt="Most used languages"/>
 
-<br/><br/>
+<br/>
 
-**CONTRIBUTION HISTORY**
+<img width="48%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&hide_border=true&background=0D1117&ring=9B4DCA&fire=F08ACB&currStreakLabel=D8A7FF&sideLabels=E9D5FF&dates=9B8AA8" alt="GitHub contribution streak"/>
 
-[Open the live GitHub contribution calendar and activity](https://github.com/DeeptiBaghel-hub)
+<br/>
+
+<img width="98%" src="https://ghchart.rshah.org/9B4DCA/DeeptiBaghel-hub" alt="GitHub contribution graph"/>
+
+<br/>
+
+<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/VIEW_FULL_GITHUB_ACTIVITY-241238?style=for-the-badge&logo=github&logoColor=white&labelColor=12091D" alt="View full GitHub activity"/></a>
 
 </div>
-
-> GitHub's contribution calendar is available directly on the profile. The external stats-card images were removed so this section no longer shows broken image placeholders when those third-party services are unavailable.
-
 ---
 
 ## 07 / CURRENTLY LEVELING UP
