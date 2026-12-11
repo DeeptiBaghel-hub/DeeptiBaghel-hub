@@ -203,7 +203,7 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <div align="center">
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeeptiBaghel-hub&theme=github_dark" alt="GitHub contribution and profile summary"/>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeeptiBaghel-hub&theme=github_dark" alt="GitHub profile and contribution summary"/>
 
 <br/>
 
@@ -212,15 +212,13 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <br/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&hide_border=true&background=0D1117&ring=818CF8&fire=A5B4FC&currStreakLabel=C7D2FE&sideLabels=CBD5E1&dates=64748B" alt="GitHub contribution streak"/>
+**CONTRIBUTION CALENDAR + STREAK**
+
+<img width="98%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&theme=github-dark-blue&hide_border=true&background=0D1117&ring=818CF8&fire=A5B4FC&currStreakLabel=C7D2FE&sideLabels=CBD5E1&dates=64748B" alt="GitHub contribution calendar and streak"/>
 
 <br/>
 
-<img width="98%" src="https://ghchart.rshah.org/818CF8/DeeptiBaghel-hub" alt="GitHub contribution graph"/>
-
-<br/>
-
-<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/VIEW_FULL_GITHUB_ACTIVITY-151B2B?style=for-the-badge&logo=github&logoColor=E2E8F0&labelColor=0D1117" alt="View full GitHub activity"/></a>
+<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/OPEN_GITHUB_CONTRIBUTIONS-151B2B?style=for-the-badge&logo=github&logoColor=E2E8F0&labelColor=0D1117" alt="Open GitHub contributions"/></a>
 
 </div>
 ---
