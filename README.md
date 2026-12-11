@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/DeeptiBaghel-hub?tab=followers"><a href="https://github.com/DeeptiBaghel-hub?tab=followers"><img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?label=1%20FOLLOWER&logo=github&logoColor=FFFFFF&style=for-the-badge&labelColor=101827&color=2563EB&cacheSeconds=60" alt="GitHub followers: 1"/></a></a>
+<a href="https://github.com/DeeptiBaghel-hub?tab=followers"><a href="https://github.com/DeeptiBaghel-hub?tab=followers"><img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?label=FOLLOWERS&logo=github&logoColor=FFFFFF&style=for-the-badge&labelColor=101827&color=2563EB&cacheSeconds=60" alt="GitHub followers: 1"/></a></a>
 <img src="https://komarev.com/ghpvc/?username=DeeptiBaghel-hub&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
