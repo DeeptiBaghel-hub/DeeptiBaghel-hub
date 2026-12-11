@@ -4,17 +4,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:090014,35:32105C,70:9B4DCA,100:F08ACB&text=DEEPTI%20BAGHEL&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=SHE%20BUILDS.%20SHE%20SHIPS.%20SHE%20SCALES.&descSize=16&descAlignY=63&animation=fadeIn" width="100%" alt="Deepti Baghel — She builds. She ships. She scales."/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,35:111B3D,70:2547A8,100:38BDF8&text=DEEPTI%20BAGHEL&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=SHE%20BUILDS.%20SHE%20SHIPS.%20SHE%20SCALES.&descSize=16&descAlignY=63&animation=fadeIn" width="100%" alt="Deepti Baghel — She builds. She ships. She scales."/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=650&color=E5B7FF&center=true&vCenter=true&width=760&lines=FULL+STACK+ENGINEER;CLOUD+%26+DEVOPS+BUILDER;AI+PRODUCT+EXPLORER;TURNING+COMPLEX+IDEAS+INTO+REAL+SYSTEMS" alt="Animated roles"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=650&color=93C5FD&center=true&vCenter=true&width=760&lines=FULL+STACK+ENGINEER;CLOUD+%26+DEVOPS+BUILDER;AI+PRODUCT+EXPLORER;TURNING+COMPLEX+IDEAS+INTO+REAL+SYSTEMS" alt="Animated roles"/>
 
 <br/><br/>
 
-<a href="https://deepti-player-one-portfolio.embarko.app/"><img src="https://img.shields.io/badge/PORTFOLIO-241238?style=for-the-badge&logo=vercel&logoColor=F5D0FE&labelColor=12091D" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/deepti-baghel-a37491327/"><img src="https://img.shields.io/badge/LINKEDIN-241238?style=for-the-badge&logo=linkedin&logoColor=F5D0FE&labelColor=12091D" alt="LinkedIn"/></a>
-<a href="mailto:deepti.gla_cs24@gla.ac.in"><img src="https://img.shields.io/badge/EMAIL-241238?style=for-the-badge&logo=gmail&logoColor=F5D0FE&labelColor=12091D" alt="Email"/></a>
+<a href="https://deepti-player-one-portfolio.embarko.app/"><img src="https://img.shields.io/badge/PORTFOLIO-241238?style=for-the-badge&logo=vercel&logoColor=BFDBFE&labelColor=12091D" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/deepti-baghel-a37491327/"><img src="https://img.shields.io/badge/LINKEDIN-241238?style=for-the-badge&logo=linkedin&logoColor=BFDBFE&labelColor=12091D" alt="LinkedIn"/></a>
+<a href="mailto:deepti.gla_cs24@gla.ac.in"><img src="https://img.shields.io/badge/EMAIL-241238?style=for-the-badge&logo=gmail&logoColor=BFDBFE&labelColor=12091D" alt="Email"/></a>
 
 <br/><br/>
 
@@ -253,8 +253,8 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=800&color=E5B7FF&center=true&vCenter=true&width=700&lines=SHE+BUILDS+THE+SYSTEM.;SHE+SHIPS+THE+VISION.;SHE+DOESN'T+WAIT+FOR+A+SEAT+AT+THE+TABLE." alt="Closing statement"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=800&color=93C5FD&center=true&vCenter=true&width=700&lines=SHE+BUILDS+THE+SYSTEM.;SHE+SHIPS+THE+VISION.;SHE+DOESN'T+WAIT+FOR+A+SEAT+AT+THE+TABLE." alt="Closing statement"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC8ACB,50:9D70E8,100:090014&height=130&section=footer" width="100%" alt="Purple and pink footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2547A8,100:080B18&height=130&section=footer" width="100%" alt="Purple and pink footer"/>
 
 </div>
