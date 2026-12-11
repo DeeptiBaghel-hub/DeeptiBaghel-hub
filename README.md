@@ -1,238 +1,253 @@
-# Deepti Baghel
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         DEEPTI BAGHEL                          -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<h3 align="center">SHE BUILDS. SHE SHIPS. SHE SCALES.</h3>
+<div align="center">
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=700&color=C084FC&center=true&vCenter=true&width=700&lines=Engineering+the+future%2C+one+system+at+a+time.;Building+scalable+cloud+architectures.;Turning+AI-powered+ideas+into+products.;A+woman+in+tech.+Just+getting+started." alt="Animated introduction"/>
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:090014,35:32105C,70:9B4DCA,100:F08ACB&text=DEEPTI%20BAGHEL&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=SHE%20BUILDS.%20SHE%20SHIPS.%20SHE%20SCALES.&descSize=16&descAlignY=63&animation=fadeIn" width="100%" alt="Deepti Baghel — She builds. She ships. She scales."/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=650&color=E5B7FF&center=true&vCenter=true&width=760&lines=FULL+STACK+ENGINEER;CLOUD+%26+DEVOPS+BUILDER;AI+PRODUCT+EXPLORER;TURNING+COMPLEX+IDEAS+INTO+REAL+SYSTEMS" alt="Animated roles"/>
+
+<br/><br/>
+
+<a href="https://deepti-player-one-portfolio.embarko.app/"><img src="https://img.shields.io/badge/PORTFOLIO-241238?style=for-the-badge&logo=vercel&logoColor=F5D0FE&labelColor=12091D" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/deepti-baghel-a37491327/"><img src="https://img.shields.io/badge/LINKEDIN-241238?style=for-the-badge&logo=linkedin&logoColor=F5D0FE&labelColor=12091D" alt="LinkedIn"/></a>
+<a href="mailto:deepti.gla_cs24@gla.ac.in"><img src="https://img.shields.io/badge/EMAIL-241238?style=for-the-badge&logo=gmail&logoColor=F5D0FE&labelColor=12091D" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=DeeptiBaghel-hub&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?style=for-the-badge&color=8B5CF6&labelColor=12091D&label=FOLLOWERS" alt="GitHub followers"/>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## 01 / THE BUILDER
+
+I'm **Deepti Baghel** — a Computer Science student at **GLA University** who loves turning ambitious ideas into useful, scalable software.
+
+I work across the stack, explore cloud infrastructure, and build AI-powered products. I care about clean engineering, thoughtful user experiences, and systems that solve actual problems.
+
+**CURRENT ENERGY**
+
+- Building full-stack products with the MERN ecosystem.
+- Exploring AWS, Oracle Cloud, and infrastructure automation.
+- Integrating AI into practical developer tools.
+- Learning system design, observability, and reliable architecture.
+
+</td>
+<td width="42%" valign="top">
+
+## THE PLAYBOOK
+
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb,aws,docker,terraform&theme=dark&perline=4" width="100%" alt="Core technology stack"/>
+
+<br/>
+
+**FOCUS**
+
+Full Stack · Cloud · DevOps · AI · SRE
+
+**MINDSET**
+
+Build boldly. Ship thoughtfully. Keep learning.
+
+</td>
+</tr>
+</table>
+
+## 02 / SELECTED BUILDS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### STACKSAGE
+
+**AWS CLOUD ARCHITECTURE ADVISOR**
+
+An AI-powered architecture companion that turns project requirements into AWS service recommendations, interactive diagrams, and Terraform.
+
+**BUILT WITH**
+
+React · Vite · Node.js · Express · MongoDB · Gemini API · Terraform
+
+- AWS architecture recommendations
+- Interactive architecture diagrams
+- Well-Architected evaluation
+- Cost estimation and service comparisons
+- Terraform generation and exports
+
+**[OPEN LIVE DEMO](https://aws-stack-advisor.vercel.app/)**
+
+</td>
+<td width="50%" valign="top">
+
+### SYSTEM OBSERVATORY
+
+**REAL-TIME MONITORING + AI PREDICTIVE SRE**
+
+A live observability platform for monitoring system health, spotting anomalies, forecasting resource usage, and accelerating root-cause analysis.
+
+**BUILT WITH**
+
+React · TypeScript · Node.js · WebSockets · Firebase · Gemini API
+
+- Live CPU, memory, disk, and network metrics
+- Rolling Z-Score anomaly detection
+- Linear Regression forecasting
+- SLO and error-budget monitoring
+- AI-assisted root-cause analysis
+
+**[OPEN LIVE DEMO](https://real-time-system-monitor-and-ai.onrender.com/)** · **[VIEW SOURCE](https://github.com/DeeptiBaghel-hub/real-time-system-monitoring)**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### CAREERNEST
+
+**FULL-STACK JOB PORTAL**
+
+A recruitment platform connecting job seekers and recruiters through job discovery, role-based workflows, and application tracking.
+
+**BUILT WITH**
+
+React · Vite · Tailwind CSS · Redux Toolkit · Node.js · Express · MongoDB · JWT · Cloudinary
+
+- Recruiter and job-seeker roles
+- Company registration and job publishing
+- Job search, filtering, and application tracking
+- Applicant management and profile uploads
+
+**[OPEN LIVE DEMO](https://job-portal-main-mocha.vercel.app/)** · **[VIEW SOURCE](https://github.com/DeeptiBaghel-hub/CareerNest)**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / TECH STACK
+
+<div align="center">
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,vite,tailwind,redux&theme=dark" alt="Frontend technologies"/>
+
+**BACKEND AND DATA**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" alt="Backend and database technologies"/>
+
+**CLOUD AND DELIVERY**
+
+<img src="https://skillicons.dev/icons?i=aws,oracle,docker,kubernetes,jenkins,githubactions,terraform&theme=dark" alt="Cloud and DevOps technologies"/>
+
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Developer tools"/>
+
+</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FULL_STACK-181028?style=for-the-badge&color=C084FC"/>
-  <img src="https://img.shields.io/badge/CLOUD_%26_DEVOPS-181028?style=for-the-badge&color=9D70E8"/>
-  <img src="https://img.shields.io/badge/AI_EXPLORER-181028?style=for-the-badge&color=EC8ACB"/>
-</p>
-
-<p align="center">
-  <a href="https://deepti-player-one-portfolio.embarko.app/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-241638?style=for-the-badge&color=D8A7FF"/>
-  </a>
-  <a href="https://www.linkedin.com/in/deepti-baghel-a37491327/">
-    <img src="https://img.shields.io/badge/LET'S_CONNECT-241638?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DeeptiBaghel-hub&label=PROFILE+VISITORS&color=C084FC&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?label=COMMUNITY&style=flat-square&color=9D70E8"/>
+REST APIs · WebSockets · JWT · Gemini API · Infrastructure as Code · CI/CD · Playwright
 </p>
 
 ---
 
-## 01 / About Me
+## 04 / EXPERIENCE
 
-I'm Deepti, a B.Tech Computer Science student at GLA University, Full Stack Developer, and technology enthusiast passionate about building solutions to real-world problems.
+### SOFTWARE DEVELOPMENT INTERN
+**Vicharanashala Lab for Education Design — IIT Ropar**  
+*June 2026 – August 2026*
 
-My interests span full-stack development, cloud architecture, AI-powered applications, DevOps, and scalable systems.
+**Yaksha FAQ Portal** · React · Node.js · MongoDB
 
-- Full Stack Development with the MERN stack.
-- Cloud infrastructure using AWS and Oracle Cloud.
-- AI integration and intelligent applications.
-- DevOps, CI/CD, automation, and containers.
-- System design and backend engineering.
-- Data structures and problem solving.
-
-> Building technology is my thing. Building technology that matters is the goal.
+Contributed to a community-driven FAQ platform, including hybrid search, AI-assisted answer generation, community moderation, and improvements to knowledge discovery and user experience.
 
 ---
 
-## 02 / Experience
+## 05 / CERTIFICATIONS
 
-### Software Development Intern
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Vicharanashala Lab for Education Design (IIT Ropar)**
+- Oracle Cloud Infrastructure 2025 Certified Architect Associate
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- AWS Academy Graduate — Cloud Foundations
 
-June 2026 – August 2026
+</td>
+<td width="50%" valign="top">
 
-**Project:** Yaksha FAQ Portal
+- Microsoft Certified: SQL AI Developer Associate
+- HackerRank Gold Badges — Java and SQL
+- Introduction to Cloud Computing — Simplilearn
 
-**Tech Stack:** React · Node.js · MongoDB
-
-- Developed features for a community-driven FAQ platform.
-- Implemented hybrid search for improved knowledge discovery.
-- Contributed to AI-powered answer generation.
-- Worked on community moderation features.
-- Improved the platform's user experience.
-
----
-
-## 03 / Technical Skills
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,vite,tailwind&theme=dark"/>
-</p>
-
-**Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark"/>
-</p>
-
-**Cloud & DevOps**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,oracle,docker,kubernetes,jenkins,githubactions,terraform,git&theme=dark"/>
-</p>
-
-**Developer Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman,github&theme=dark"/>
-</p>
-
-**Additional Technologies**
-
-`REST APIs` `WebSockets` `JWT Authentication` `Gemini API` `Terraform` `Infrastructure as Code` `CI/CD` `Playwright` `GitHub Actions`
+</td>
+</tr>
+</table>
 
 ---
 
-## 04 / Featured Projects
+## 06 / GITHUB, IN MOTION
 
-### StackSage — AWS Cloud Architecture Advisor
+<div align="center">
 
-[Live Demo](https://aws-stack-advisor.vercel.app/)
+<img width="96%" src="https://github-readme-stats.vercel.app/api?username=DeeptiBaghel-hub&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D8A7FF&icon_color=F08ACB&text_color=E9D5FF&rank_icon=github" alt="GitHub statistics"/>
 
-An AI-powered platform that helps developers select AWS services and design cloud architectures based on project requirements.
+<img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeeptiBaghel-hub&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=D8A7FF&text_color=E9D5FF" alt="Most used languages"/>
+<img width="47%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&hide_border=true&background=0D1117&ring=9B4DCA&fire=F08ACB&currStreakLabel=D8A7FF&sideLabels=E9D5FF&dates=9B8AA8" alt="GitHub contribution streak"/>
 
-**Tech Stack:** React · Vite · Node.js · Express · MongoDB · Gemini API · Terraform
+<br/>
 
-- AI-powered AWS architecture recommendations.
-- Interactive cloud architecture diagrams.
-- AWS Well-Architected Framework evaluation.
-- Gemini-powered AI assistant.
-- AWS service comparisons and cost estimation.
-- Automated Terraform code generation.
-- JWT authentication and saved recommendations.
-- PDF, JSON, SVG, PNG and Mermaid exports.
-- Playwright testing and GitHub Actions automation.
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=DeeptiBaghel-hub&bg_color=0D1117&color=E9D5FF&line=9B4DCA&point=F08ACB&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
-### Real-Time System Observatory & AI Predictive SRE
-
-[Live Demo](https://real-time-system-monitor-and-ai.onrender.com/) · [Source Code](https://github.com/DeeptiBaghel-hub/real-time-system-monitoring)
-
-A real-time observability platform designed to monitor infrastructure, detect anomalies, and forecast potential resource exhaustion.
-
-**Tech Stack:** React · TypeScript · Node.js · Express · WebSockets · Firebase · Gemini API
-
-- Real-time CPU, memory, disk, and network monitoring.
-- WebSocket-based live updates.
-- Anomaly detection using Rolling Z-Score.
-- Resource forecasting using Linear Regression.
-- SLO and error-budget monitoring.
-- Automated recovery runbooks.
-- AI-assisted root-cause analysis.
-- Automated post-mortem reports.
-
-### CareerNest — Job Portal
-
-[Live Demo](https://job-portal-main-mocha.vercel.app/) · [Source Code](https://github.com/DeeptiBaghel-hub/CareerNest)
-
-A full-stack recruitment platform connecting recruiters and job seekers through job discovery and application management.
-
-**Tech Stack:** React · Vite · Tailwind CSS · Redux Toolkit · Node.js · Express · MongoDB · JWT · Cloudinary
-
-- Secure JWT authentication.
-- Dedicated recruiter and job seeker roles.
-- Company registration and job posting.
-- Job discovery and filtering.
-- Application management and status tracking.
-- Recruiter-side applicant management.
-- Resume and profile photo uploads.
+</div>
 
 ---
 
-## 05 / Certifications & Achievements
+## 07 / CURRENTLY LEVELING UP
 
-- Oracle Cloud Infrastructure 2025 Certified Architect Associate.
-- Oracle Cloud Infrastructure 2025 Certified Foundations Associate.
-- AWS Academy Graduate – Cloud Foundations.
-- Microsoft Certified: SQL AI Developer Associate.
-- HackerRank Gold Badges – Java & SQL.
-- Introduction to Cloud Computing – Simplilearn.
-
----
-
-## 06 / GitHub Statistics
-
-<p align="center">
-  <img width="98%" src="https://github-readme-stats.vercel.app/api?username=DeeptiBaghel-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=EC8ACB" alt="GitHub Statistics"/>
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeeptiBaghel-hub&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC"/>
-  <img width="48%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&theme=tokyonight&hide_border=true&background=0D1117&ring=C084FC&fire=EC8ACB"/>
-</p>
+| AREA | DIRECTION |
+|:--|:--|
+| Cloud & Architecture | AWS, Oracle Cloud, scalable systems |
+| Containers | Docker, Kubernetes |
+| Infrastructure | Terraform, Infrastructure as Code |
+| Delivery | Jenkins, GitHub Actions, CI/CD |
+| Reliability | Observability, SRE, system design |
+| AI Engineering | AI integrations and intelligent applications |
+| Problem Solving | Data structures and algorithms |
 
 ---
 
-## Contribution Activity
+## 08 / FIND ME
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DeeptiBaghel-hub/DeeptiBaghel-hub/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution animation"/>
-</p>
+<div align="center">
 
----
+<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/GITHUB-181028?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/deepti-baghel-a37491327/"><img src="https://img.shields.io/badge/LINKEDIN-181028?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/D_deepti/"><img src="https://img.shields.io/badge/LEETCODE-181028?style=for-the-badge&logo=leetcode&logoColor=F5B942" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/profile/sagar_deepti_ba1"><img src="https://img.shields.io/badge/HACKERRANK-181028?style=for-the-badge&logo=hackerrank&logoColor=2EC866" alt="HackerRank"/></a>
 
-## 07 / Currently Learning
+<br/><br/>
 
-| Focus Area | Current Direction |
-|---|---|
-| Docker & Kubernetes | Containerization and orchestration |
-| AWS & Oracle Cloud | Cloud architecture |
-| Terraform | Infrastructure as Code |
-| Jenkins & CI/CD | Deployment automation |
-| System Design | Scalable architecture |
-| Observability & SRE | Reliable systems |
-| AI Integration | Intelligent applications |
-| DSA | Problem solving |
+**PORTFOLIO:** [deepti-player-one-portfolio.embarko.app](https://deepti-player-one-portfolio.embarko.app/)  
+**EMAIL:** [deepti.gla_cs24@gla.ac.in](mailto:deepti.gla_cs24@gla.ac.in)
 
----
+<br/>
 
-## 08 / Connect With Me
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=800&color=E5B7FF&center=true&vCenter=true&width=700&lines=SHE+BUILDS+THE+SYSTEM.;SHE+SHIPS+THE+VISION.;SHE+DOESN'T+WAIT+FOR+A+SEAT+AT+THE+TABLE." alt="Closing statement"/>
 
-<p align="center">
-  <a href="https://github.com/DeeptiBaghel-hub">
-    <img src="https://img.shields.io/badge/GITHUB-181028?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/deepti-baghel-a37491327/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/D_deepti/">
-    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/sagar_deepti_ba1">
-    <img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC8ACB,50:9D70E8,100:090014&height=130&section=footer" width="100%" alt="Purple and pink footer"/>
 
-<p align="center">
-  <a href="mailto:deepti.gla_cs24@gla.ac.in">deepti.gla_cs24@gla.ac.in</a>
-</p>
-
-<h2 align="center">SHE BUILDS THE SYSTEM.</h2>
-<h3 align="center">SHE DOESN'T WAIT FOR A SEAT AT THE TABLE.</h3>
-
-<p align="center">
-  <i>Engineering with ambition. Creating with purpose. Scaling without limits.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241638,50:9D70E8,100:EC8ACB&height=140&section=footer"/>
-</p>
+</div>
