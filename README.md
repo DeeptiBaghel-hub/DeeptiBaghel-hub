@@ -1,9 +1,9 @@
-# Deepti Baghel
+#  Hey, I'm Deepti Baghel
 
-\<h3 align="center">SHE BUILDS. SHE SHIPS. SHE SCALES 💅\</h3>
+\<h3 align="center">SHE BUILDS. SHE SHIPS. SHE SCALES. 💅\</h3>
 
 \<h3 align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=700&color=C084FC&center=true&vCenter=true&width=700&lines=Engineering+the+future%2C+one+system+at+a+time.;Building+scalable+cloud+architectures.;Turning+AI-powered+ideas+into+products.;A+woman+in+tech.+Just+getting+started](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=700\&color=C084FC\&center=true\&vCenter=true\&width=700\&lines=Engineering+the+future%2C+one+system+at+a+time.;Building+scalable+cloud+architectures.;Turning+AI-powered+ideas+into+products.;A+woman+in+tech.+Just+getting+started)." alt="Animated introduction"/>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=700&color=C084FC&center=true&vCenter=true&width=700&lines=Engineering+the+future%2C+one+system+at+a+time.;Cloud+architectures+are+my+kind+of+art.;AI-powered+ideas+%E2%86%92+real-world+products.;Not+just+building+apps.+Building+impact.;A+woman+in+tech.+And+just+getting+started](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=700\&color=C084FC\&center=true\&vCenter=true\&width=700\&lines=Engineering+the+future%2C+one+system+at+a+time.;Cloud+architectures+are+my+kind+of+art.;AI-powered+ideas+%E2%86%92+real-world+products.;Not+just+building+apps.+Building+impact.;A+woman+in+tech.+And+just+getting+started)" alt="Animated introduction"/>
 \</h3>
 
 \<p align="center">
@@ -14,7 +14,7 @@
 
 \<p align="center">
 &#x20; \<a href="[https://deepti-player-one-portfolio.embarko.app/](https://deepti-player-one-portfolio.embarko.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-241638?style=for-the-badge&color=D8A7FF](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-241638?style=for-the-badge\&color=D8A7FF)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/✦\_EXPLORE_MY_PORTFOLIO-241638?style=for-the-badge&color=D8A7FF](https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-241638?style=for-the-badge\&color=D8A7FF)"/>
 &#x20; \</a>
 &#x20; \<a href="[https://www.linkedin.com/in/deepti-baghel-a37491327/](https://www.linkedin.com/in/deepti-baghel-a37491327/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_CONNECT-241638?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -28,148 +28,41 @@
 
 ---
 
-## 01 / About Me
+##  01 / THE GIRL BEHIND THE GITHUB
 
-I'm Deepti, a B.Tech Computer Science student at GLA University, Full Stack Developer, and technology enthusiast passionate about building solutions to real-world problems.
+I'm Deepti — a B.Tech Computer Science student at GLA University, a Full Stack Developer, and a girl who genuinely loves engineering things that solve real problems.
 
-My interests span full-stack development, cloud architecture, AI-powered applications, DevOps, and scalable systems.
+My world revolves around building scalable applications, designing cloud architectures, exploring AI, and making complex systems work beautifully.
 
-- Full Stack Development with the MERN stack.
-- Cloud infrastructure using AWS and Oracle Cloud.
-- AI integration and intelligent applications.
-- DevOps, CI/CD, automation, and containers.
-- System design and backend engineering.
-- Data structures and problem solving.
+**A little about my engineering DNA:**
+
+-  Full Stack Development
+-  AWS and Oracle Cloud
+-  AI-powered applications
+-  DevOps, CI/CD and automation
+-  System Design and scalable architecture
 
 > Building technology is my thing. Building technology that matters is the goal.
 
 ---
 
-## 02 / Experience
+## 🚀 PROJECT LINKS
 
-### Software Development Intern
+### ✦ StackSage — AWS Cloud Architecture Advisor
 
-**Vicharanashala Lab for Education Design (IIT Ropar)**
+[🚀 LIVE DEMO](https://aws-stack-advisor.vercel.app/)
 
-June 2026 – August 2026
+### ✦ Real-Time System Observatory
 
-**Project: Yaksha FAQ Portal**
+[🚀 LIVE DEMO](https://real-time-system-monitor-and-ai.onrender.com/) · [💻 SOURCE CODE](https://github.com/DeeptiBaghel-hub/real-time-system-monitoring)
 
-**Tech Stack:** React · Node.js · MongoDB
+### ✦ CareerNest — Job Portal
 
-- Developed features for a community-driven FAQ platform.
-- Implemented hybrid search for improved knowledge discovery.
-- Contributed to AI-powered answer generation.
-- Worked on community moderation features.
-- Improved the platform's user experience.
+[🚀 LIVE DEMO](https://job-portal-main-mocha.vercel.app/) · [💻 SOURCE CODE](https://github.com/DeeptiBaghel-hub/CareerNest)
 
 ---
 
-## 03 / Technical Skills
-
-**Frontend**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,vite,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,vite,tailwind\&theme=dark)"/>
-\</p>
-
-**Backend**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)"/>
-\</p>
-
-**Databases**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&theme=dark)"/>
-\</p>
-
-**Cloud & DevOps**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,oracle,docker,kubernetes,jenkins,githubactions,terraform,git&theme=dark](https://skillicons.dev/icons?i=aws,oracle,docker,kubernetes,jenkins,githubactions,terraform,git\&theme=dark)"/>
-\</p>
-
-**Developer Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,github&theme=dark](https://skillicons.dev/icons?i=vscode,postman,github\&theme=dark)"/>
-\</p>
-
-**Additional Technologies**
-
-`REST APIs` `WebSockets` `JWT Authentication` `Gemini API` `Terraform` `Infrastructure as Code` `CI/CD` `Playwright` `GitHub Actions`
-
----
-
-## 04 / Featured Projects
-
-### StackSage — AWS Cloud Architecture Advisor
-
-[Live Demo](https://aws-stack-advisor.vercel.app/)
-
-An AI-powered platform that helps developers select AWS services and design cloud architectures based on project requirements.
-
-**Tech Stack:** React · Vite · Node.js · Express · MongoDB · Gemini API · Terraform
-
-- AI-powered AWS architecture recommendations.
-- Interactive cloud architecture diagrams.
-- AWS Well-Architected Framework evaluation.
-- Gemini-powered AI assistant.
-- AWS service comparisons and cost estimation.
-- Automated Terraform code generation.
-- JWT authentication and saved recommendations.
-- PDF, JSON, SVG, PNG and Mermaid exports.
-- Playwright testing and GitHub Actions automation.
-
-### Real-Time System Observatory & AI Predictive SRE
-
-[Live Demo](https://real-time-system-monitor-and-ai.onrender.com/) · [Source Code](https://github.com/DeeptiBaghel-hub/real-time-system-monitoring)
-
-A real-time observability platform designed to monitor infrastructure, detect anomalies, and forecast potential resource exhaustion.
-
-**Tech Stack:** React · TypeScript · Node.js · Express · WebSockets · Firebase · Gemini API
-
-- Real-time CPU, memory, disk, and network monitoring.
-- WebSocket-based live updates.
-- Anomaly detection using Rolling Z-Score.
-- Resource forecasting using Linear Regression.
-- SLO and error-budget monitoring.
-- Automated recovery runbooks.
-- AI-assisted root-cause analysis.
-- Automated post-mortem reports.
-
-### CareerNest — Job Portal
-
-[Live Demo](https://job-portal-main-mocha.vercel.app/) · [Source Code](https://github.com/DeeptiBaghel-hub/CareerNest)
-
-A full-stack recruitment platform connecting recruiters and job seekers through job discovery and application management.
-
-**Tech Stack:** React · Vite · Tailwind CSS · Redux Toolkit · Node.js · Express · MongoDB · JWT · Cloudinary
-
-- Secure JWT authentication.
-- Dedicated recruiter and job seeker roles.
-- Company registration and job posting.
-- Job discovery and filtering.
-- Application management and status tracking.
-- Recruiter-side applicant management.
-- Resume and profile photo uploads.
-
----
-
-## 05 / Certifications & Achievements
-
-- Oracle Cloud Infrastructure 2025 Certified Architect Associate.
-- Oracle Cloud Infrastructure 2025 Certified Foundations Associate.
-- AWS Academy Graduate – Cloud Foundations.
-- Microsoft Certified: SQL AI Developer Associate.
-- HackerRank Gold Badges – Java & SQL.
-- Introduction to Cloud Computing – Simplilearn.
-
----
-
-## 06 / GitHub Statistics
+## 📊 GITHUB STATS
 
 \<p align="center">
 &#x20; \<img width="98%" src="[https://github-readme-stats.vercel.app/api?username=DeeptiBaghel-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=EC8ACB](https://github-readme-stats.vercel.app/api?username=DeeptiBaghel-hub\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=C084FC\&icon_color=EC8ACB)" alt="GitHub Statistics"/>
@@ -182,40 +75,14 @@ A full-stack recruitment platform connecting recruiters and job seekers through 
 
 ---
 
-## Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/DeeptiBaghel-hub/DeeptiBaghel-hub/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/DeeptiBaghel-hub/DeeptiBaghel-hub/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution animation"/>
-\</p>
-
----
-
-## 07 / Currently Learning
-
-| Focus Area          | Current Direction                  |
-| ------------------- | ---------------------------------- |
-| Docker & Kubernetes | Containerization and orchestration |
-| AWS & Oracle Cloud  | Cloud architecture                 |
-| Terraform           | Infrastructure as Code             |
-| Jenkins & CI/CD     | Deployment automation              |
-| System Design       | Scalable architecture              |
-| Observability & SRE | Reliable systems                   |
-| AI Integration      | Intelligent applications           |
-| DSA                 | Problem solving                    |
-
----
-
-## 08 / Connect With Me
+## 💌 CONNECT WITH ME
 
 \<p align="center">   \<a href="[https://github.com/DeeptiBaghel-hub](https://github.com/DeeptiBaghel-hub)">     \<img src="[https://img.shields.io/badge/GITHUB-181028?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181028?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/deepti-baghel-a37491327/](https://www.linkedin.com/in/deepti-baghel-a37491327/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://leetcode.com/u/D_deepti/](https://leetcode.com/u/D_deepti/)">     \<img src="[https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>   \</a>   \<a href="[https://www.hackerrank.com/profile/sagar_deepti_ba1](https://www.hackerrank.com/profile/sagar_deepti_ba1)">     \<img src="[https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>   \</a> \</p>
 
-\<p align="center">   \<a href="mailto\:deepti.gla_cs24\@gla.ac.in">deepti.gla_cs24\@gla.ac.in\</a> \</p>
+\<p align="center">   📧 \<a href="mailto\:deepti.gla_cs24\@gla.ac.in">deepti.gla_cs24\@gla.ac.in\</a> \</p>
 
-\<h2 align="center">SHE BUILDS THE SYSTEM.\</h2> \<h3 align="center">SHE DOESN'T WAIT FOR A SEAT AT THE TABLE.\</h3>
-
-\<p align="center">
-&#x20; \<i>Engineering with ambition. Creating with purpose. Scaling without limits.\</i>
-\</p>
+\<h2 align="center"> SHE BUILDS THE SYSTEM.\</h2>
+\<h3 align="center">SHE DOESN'T WAIT FOR A SEAT AT THE TABLE.\</h3>
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:241638,50:9D70E8,100\:EC8ACB&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:241638,50:9D70E8,100\:EC8ACB\&height=140\&section=footer)"/>
