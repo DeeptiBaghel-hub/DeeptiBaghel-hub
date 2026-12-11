@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B18,35:111B3D,70:2547A8,100:38BDF8&text=DEEPTI%20BAGHEL&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=SHE%20BUILDS.%20SHE%20SHIPS.%20SHE%20SCALES.&descSize=16&descAlignY=63&animation=fadeIn" width="100%" alt="Deepti Baghel — She builds. She ships. She scales."/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:070B16,50:142B52,100:2563EB&text=DEEPTI%20BAGHEL&fontColor=EAF2FF&fontSize=42&fontAlignY=39&desc=SHE%20BUILDS.%20SHE%20SHIPS.%20SHE%20SCALES.&descSize=12&descAlignY=68&font=Press%20Start%202P&animation=twinkling" width="100%" alt="Pixel-style Deepti Baghel banner"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/DeeptiBaghel-hub?tab=followers"><img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?label=FOLLOWERS&logo=github&logoColor=E2E8F0&style=for-the-badge&labelColor=0D1117&color=38BDF8&cacheSeconds=1800" alt="GitHub followers"/></a>
+<a href="https://github.com/DeeptiBaghel-hub?tab=followers"><a href="https://github.com/DeeptiBaghel-hub?tab=followers"><img src="https://img.shields.io/github/followers/DeeptiBaghel-hub?label=1%20FOLLOWER&logo=github&logoColor=FFFFFF&style=for-the-badge&labelColor=101827&color=2563EB&cacheSeconds=60" alt="GitHub followers: 1"/></a></a>
 <img src="https://komarev.com/ghpvc/?username=DeeptiBaghel-hub&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -255,6 +255,6 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=800&color=93C5FD&center=true&vCenter=true&width=700&lines=SHE+BUILDS+THE+SYSTEM.;SHE+SHIPS+THE+VISION.;SHE+DOESN'T+WAIT+FOR+A+SEAT+AT+THE+TABLE." alt="Closing statement"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2547A8,100:080B18&height=130&section=footer" width="100%" alt="Purple and pink footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&section=footer&color=0:2563EB,50:142B52,100:070B16&text=GAME%20OVER%3F%20NEVER.&fontColor=EAF2FF&fontSize=18&font=Press%20Start%202P&animation=twinkling" width="100%" alt="Pixel-style blue footer"/>
 
 </div>
