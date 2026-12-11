@@ -212,15 +212,15 @@ Contributed to a community-driven FAQ platform, including hybrid search, AI-assi
 
 <br/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&hide_border=true&background=0D1117&ring=9B4DCA&fire=F08ACB&currStreakLabel=D8A7FF&sideLabels=E9D5FF&dates=9B8AA8" alt="GitHub contribution streak"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=DeeptiBaghel-hub&hide_border=true&background=0D1117&ring=818CF8&fire=A5B4FC&currStreakLabel=C7D2FE&sideLabels=CBD5E1&dates=64748B" alt="GitHub contribution streak"/>
 
 <br/>
 
-<img width="98%" src="https://ghchart.rshah.org/9B4DCA/DeeptiBaghel-hub" alt="GitHub contribution graph"/>
+<img width="98%" src="https://ghchart.rshah.org/818CF8/DeeptiBaghel-hub" alt="GitHub contribution graph"/>
 
 <br/>
 
-<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/VIEW_FULL_GITHUB_ACTIVITY-241238?style=for-the-badge&logo=github&logoColor=white&labelColor=12091D" alt="View full GitHub activity"/></a>
+<a href="https://github.com/DeeptiBaghel-hub"><img src="https://img.shields.io/badge/VIEW_FULL_GITHUB_ACTIVITY-151B2B?style=for-the-badge&logo=github&logoColor=E2E8F0&labelColor=0D1117" alt="View full GitHub activity"/></a>
 
 </div>
 ---
